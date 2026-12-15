@@ -1,202 +1,725 @@
+
 <!DOCTYPE html>
 <html lang="en">
 <head>
 <meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#080b10">
 
-<title>HARSH BHAGAT</title>
-
-<!-- GOOGLE FONTS -->
-<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700&family=Inter:wght@300;400;600&display=swap" rel="stylesheet">
-
-<!-- FONT AWESOME -->
-<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"/>
+<title>GUJRATI TRADER | Premium Account Support</title>
 
 <style>
-
-/* RESET */
-*{
-  margin:0;
-  padding:0;
-  box-sizing:border-box;
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
 }
 
-body{
-  font-family:'Inter', sans-serif;
-  background: radial-gradient(circle at top, #0a0a0a, #000);
-  color:#fff;
-  text-align:center;
-  overflow-x:hidden;
+:root {
+    --gold: #e6bd65;
+    --gold2: #f5dc9b;
+    --green: #00d99a;
+    --red: #ff5865;
+    --bg: #080b10;
+    --card: #121923;
+    --muted: #929ba8;
+    --blue: #2AABEE;
 }
 
-/* BACKGROUND GLOW */
-.bg-glow{
-  position:fixed;
-  width:500px;
-  height:500px;
-  background:radial-gradient(circle, rgba(212,175,55,0.15), transparent);
-  top:-120px;
-  left:50%;
-  transform:translateX(-50%);
-  filter:blur(120px);
-  z-index:-1;
+body {
+    background: var(--bg);
+    color: white;
+    font-family: Arial, sans-serif;
+}
+
+.container {
+    max-width: 480px;
+    width: 100%;
+    margin: auto;
+    padding: 0 17px;
+}
+
+/* HEADER */
+
+header {
+    height: 65px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border-bottom: 1px solid #242a32;
+    background: #0b0e14;
+}
+
+.logo {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.logo img {
+    height: 40px;
+    width: 40px;
+    object-fit: contain;
+}
+
+.logo h2 {
+    font-size: 18px;
+    color: var(--gold);
+    letter-spacing: 1.3px;
+    font-weight: 900;
 }
 
 /* HERO */
-.hero{
-  padding:70px 20px 40px;
+
+.hero {
+    text-align: center;
+    padding: 35px 5px 27px;
+    background: radial-gradient(
+        ellipse at top,
+        #292216 0%,
+        #11141b 45%,
+        #080b10 100%
+    );
 }
 
-/* LOGO */
-.hero img{
-  width:140px;
-  height:140px;
-  border-radius:50%;
-  border:2px solid rgba(212,175,55,0.5);
-  box-shadow:
-    0 0 25px rgba(212,175,55,0.3),
-    inset 0 0 20px rgba(255,255,255,0.05);
-  margin-bottom:20px;
+.tag {
+    color: var(--gold);
+    font-size: 10px;
+    letter-spacing: 2px;
+    margin-bottom: 13px;
 }
 
-/* NAME */
-.trader-name{
-  font-family:'Playfair Display', serif;
-  font-size:30px;
-  font-weight:700;
-  margin-bottom:18px;
-  color:#d4af37;
-  letter-spacing:1px;
+.hero h1 {
+    font-size: 35px;
+    color: var(--gold2);
+    font-weight: 900;
+    letter-spacing: 1px;
 }
 
-/* HEADLINE */
-.hero h1{
-  font-family:'Playfair Display', serif;
-  font-size:34px;
-  font-weight:700;
-  margin-bottom:10px;
+.hero h3 {
+    font-size: 13px;
+    margin-top: 10px;
+    letter-spacing: 3px;
 }
 
-.hero p{
-  font-size:15px;
-  color:#aaa;
-  letter-spacing:0.5px;
+.hero p {
+    color: #a0a9b5;
+    font-size: 12px;
+    line-height: 1.8;
+    margin: 14px auto 0;
+    max-width: 330px;
 }
 
-/* CTA BUTTON */
-.cta{
-  display:inline-block;
-  width:100%;
-  max-width:320px;
-  padding:16px;
-  margin:30px auto;
-  font-size:16px;
-  font-weight:600;
-  border-radius:50px;
-  background: linear-gradient(135deg,#d4af37,#f5d77a);
-  color:#000;
-  text-decoration:none;
-  transition:0.3s;
-  box-shadow:0 10px 40px rgba(212,175,55,0.3);
+/* PREMIUM TELEGRAM BANNER */
+
+.telegram-card {
+    display: flex;
+    align-items: center;
+    gap: 13px;
+    width: 100%;
+    max-width: 360px;
+    margin: 23px auto 0;
+    padding: 14px;
+    text-align: left;
+    text-decoration: none;
+    border-radius: 12px;
+    border: 1px solid #24435a;
+    background: linear-gradient(110deg,#102432,#111923);
+    box-shadow: 0 8px 25px #168ac020;
+    transition: .3s;
 }
 
-.cta:hover{
-  transform:translateY(-3px);
-  box-shadow:0 0 30px rgba(212,175,55,0.7);
+.telegram-card:active {
+    transform: scale(.97);
 }
 
-/* INFO SECTION */
-.info{
-  padding:30px 20px;
+.telegram-icon {
+    width: 48px;
+    height: 48px;
+    flex-shrink: 0;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 12px;
+    background: linear-gradient(135deg,#2AABEE,#168AC0);
 }
 
-/* CARD */
-.card{
-  background: rgba(255,255,255,0.03);
-  backdrop-filter: blur(15px);
-  border-radius:20px;
-  padding:25px;
-  border:1px solid rgba(255,255,255,0.08);
-  box-shadow:0 0 40px rgba(0,0,0,0.6);
+.telegram-content {
+    flex: 1;
+    min-width: 0;
 }
 
-/* POINT */
-.point{
-  display:flex;
-  gap:14px;
-  align-items:center;
-  margin:16px 0;
+.telegram-content span {
+    color: #55C8FA;
+    font-size: 9px;
+    letter-spacing: 1.5px;
+    font-weight: bold;
 }
 
-.point i{
-  color:#d4af37;
-  font-size:18px;
+.telegram-content h3 {
+    color: #fff;
+    font-size: 13px;
+    margin: 5px 0;
+    letter-spacing: 0;
 }
 
-.point span{
-  font-size:15px;
-  text-align:left;
-  color:#ddd;
+.telegram-content p {
+    color: #93A5B4;
+    font-size: 10px;
+    margin: 0;
+    line-height: 1.5;
+}
+
+.telegram-arrow {
+    color: #55C8FA;
+    font-size: 23px;
+    padding: 0 5px;
+}
+
+/* MARKET */
+
+.market {
+    padding-top: 25px;
+}
+
+.market-heading {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin-bottom: 13px;
+}
+
+.market-heading h2 {
+    font-size: 16px;
+}
+
+.live {
+    color: var(--green);
+    font-size: 10px;
+    display: flex;
+    align-items: center;
+    gap: 6px;
+}
+
+.dot {
+    width: 7px;
+    height: 7px;
+    background: var(--green);
+    border-radius: 50%;
+    box-shadow: 0 0 9px var(--green);
+    animation: blink 1.5s infinite;
+}
+
+@keyframes blink {
+    50% { opacity: .3; }
+}
+
+.market-card {
+    background: linear-gradient(110deg,#171e28,#10151d);
+    border: 1px solid #29313c;
+    border-radius: 9px;
+    padding: 15px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 9px;
+}
+
+.market-name {
+    font-size: 13px;
+    font-weight: bold;
+}
+
+.market-symbol {
+    color: #798492;
+    font-size: 10px;
+    margin-top: 5px;
+}
+
+.market-right {
+    text-align: right;
+}
+
+.price {
+    font-size: 19px;
+    font-weight: 800;
+}
+
+.change {
+    font-size: 11px;
+    margin-top: 5px;
+    font-weight: bold;
+}
+
+.green { color: var(--green); }
+.red { color: var(--red); }
+
+.update-time {
+    color: #707c89;
+    text-align: center;
+    font-size: 10px;
+    margin: 9px 0 0;
+}
+
+/* ACCOUNT HANDLING */
+
+.account-section {
+    padding: 35px 0 20px;
+}
+
+.account-heading {
+    text-align: center;
+    margin-bottom: 21px;
+}
+
+.account-heading span {
+    color: var(--gold);
+    font-size: 10px;
+    letter-spacing: 2px;
+}
+
+.account-heading h2 {
+    color: var(--gold2);
+    font-size: 21px;
+    margin: 9px 0;
+}
+
+.account-heading p {
+    font-size: 11px;
+    color: var(--muted);
+}
+
+.account-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 11px;
+}
+
+.account-card {
+    background: linear-gradient(145deg,#171e28,#10151d);
+    border: 1px solid #29313c;
+    border-radius: 10px;
+    padding: 17px 13px;
+    min-height: 145px;
+    transition: .3s;
+}
+
+.account-card:active {
+    border-color: #b28b43;
+}
+
+.account-icon {
+    color: var(--gold);
+    font-size: 25px;
+    margin-bottom: 12px;
+}
+
+.account-card h3 {
+    color: var(--gold2);
+    font-size: 12px;
+    margin-bottom: 8px;
+}
+
+.account-card p {
+    font-size: 10px;
+    color: var(--muted);
+    line-height: 1.7;
+}
+
+/* TRUST */
+
+.trust {
+    margin-top: 19px;
+    padding: 17px;
+    border: 1px solid #353022;
+    background: linear-gradient(135deg,#1c1b16,#11151b);
+    border-radius: 10px;
+}
+
+.trust h3 {
+    font-size: 14px;
+    color: var(--gold);
+    margin-bottom: 12px;
+}
+
+.trust-item {
+    display: flex;
+    gap: 9px;
+    margin: 10px 0;
+    color: #c4cbd3;
+    font-size: 11px;
+    line-height: 1.5;
+}
+
+.check {
+    color: var(--green);
+    font-weight: bold;
+}
+
+/* DISCLAIMER */
+
+.disclaimer {
+    margin-top: 20px;
+    background: #111720;
+    border: 1px solid #29313c;
+    padding: 14px;
+    border-radius: 8px;
+    color: #909aa7;
+    font-size: 10px;
+    line-height: 1.8;
+}
+
+.disclaimer strong {
+    color: var(--gold);
 }
 
 /* FOOTER */
-.footer{
-  padding:25px 10px;
-  font-size:12px;
-  color:#777;
+
+footer {
+    margin-top: 22px;
+    padding: 19px 10px;
+    text-align: center;
+    border-top: 1px solid #252b34;
+    color: #717c88;
+    font-size: 10px;
+    line-height: 1.9;
 }
 
+footer strong {
+    color: var(--gold);
+    font-size: 13px;
+}
+
+@media(max-width:360px) {
+    .hero h1 { font-size: 29px; }
+    .logo h2 { font-size: 15px; }
+    .price { font-size: 17px; }
+    .account-card { padding: 14px 10px; }
+}
 </style>
-<!-- Meta Pixel Code -->
-<script>
-!function(f,b,e,v,n,t,s)
-{if(f.fbq)return;n=f.fbq=function(){n.callMethod?
-n.callMethod.apply(n,arguments):n.queue.push(arguments)};
-if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';
-n.queue=[];t=b.createElement(e);t.async=!0;
-t.src=v;s=b.getElementsByTagName(e)[0];
-s.parentNode.insertBefore(t,s)}(window, document,'script',
-'https://connect.facebook.net/en_US/fbevents.js');
-fbq('init', '1110158348140470');
-fbq('track', 'PageView');
-</script>
-<noscript><img height="1" width="1" style="display:none"
-src="https://www.facebook.com/tr?id=1110158348140470&ev=PageView&noscript=1"
-/></noscript>
-<!-- End Meta Pixel Code -->
 </head>
 
 <body>
 
-<div class="bg-glow"></div>
+<header>
+    <div class="logo">
+        <img src="logo.png" alt="Gujrati Trader Logo">
+        <h2>GUJRATI TRADER</h2>
+    </div>
+</header>
+
+<main class="container">
+
+<!-- HERO -->
 
 <section class="hero">
 
-  <img src="images.jpg">
+    <div class="tag">WELCOME TO OUR TRADING COMMUNITY</div>
 
-  <div class="trader-name">
-    Harsh bhagat
-  </div>
+    <h1>GUJRATI TRADER</h1>
 
-  <h1>India’s Most Trusted Trading Community</h1>
-  <p>Precision Signals • Smart Risk Management • Consistent Growth</p>
+    <h3>PROFESSIONAL ACCOUNT SUPPORT</h3>
 
-  <!-- CTA -->
-  <a href="https://t.me/+PLGlYJej4lpmMzll" target="_blank" class="cta subscribe-btn">
-    <i class="fab fa-telegram-plane"></i> Join Telegram
-  </a>
+    <p>
+        Smart Market Insights, Portfolio Monitoring
+        and Professional Account Assistance.
+    </p>
+
+    <!-- SINGLE TELEGRAM BUTTON -->
+
+    <a href="https://t.me/+PKx00uhpyfU2ZTA9"
+       target="_blank"
+       rel="noopener noreferrer"
+       class="telegram-card">
+
+        <div class="telegram-icon">
+            <svg viewBox="0 0 24 24" width="25" height="25"
+                 fill="white" aria-hidden="true">
+                <path d="M21.9 3.3 18.6 20c-.2 1.2-.9 1.5-1.8 1l-5-3.7-2.4 2.3c-.3.3-.5.5-1 .5l.4-5.1 9.3-8.4c.4-.4-.1-.6-.6-.2L6 13.7l-5-1.6c-1.1-.4-1.1-1.1.2-1.6L20.5 3c.9-.3 1.7.2 1.4.3z"/>
+            </svg>
+        </div>
+
+        <div class="telegram-content">
+            <span>CONNECT WITH US</span>
+            <h3>Join Our Trading Community</h3>
+            <p>Market Insights • Account Support</p>
+        </div>
+
+        <div class="telegram-arrow">↗</div>
+
+    </a>
 
 </section>
 
-<section class="info">
-  <div class="card">
+<!-- LIVE MARKET -->
 
-    <div class="point">
-      <i class="fa-solid fa-chart-line"></i>
-      <span>Intraday, Options, NIFTY & BANKNIFTY Calls</span>
+<section class="market">
+
+    <div class="market-heading">
+        <h2>Market Overview</h2>
+
+        <div class="live">
+            <span class="dot"></span>
+            MARKET FEED
+        </div>
     </div>
 
-    <div class="point">
-      <i class="fa-solid fa-bullseye"></i>
-      <span>Accurate Entry, Exit & Target Levels</span>
+    <div class="market-card">
+        <div>
+            <div class="market-name">NIFTY 50</div>
+            <div class="market-symbol">NSE • INDEX</div>
+        </div>
+
+        <div class="market-right">
+            <div class="price" id="niftyPrice">--</div>
+            <div class="change" id="niftyChange">Loading...</div>
+        </div>
     </div>
+
+    <div class="market-card">
+        <div>
+            <div class="market-name">BANK NIFTY</div>
+            <div class="market-symbol">NSE • INDEX</div>
+        </div>
+
+        <div class="market-right">
+            <div class="price" id="bankPrice">--</div>
+            <div class="change" id="bankChange">Loading...</div>
+        </div>
+    </div>
+
+    <div class="market-card">
+        <div>
+            <div class="market-name">SENSEX</div>
+            <div class="market-symbol">BSE • INDEX</div>
+        </div>
+
+        <div class="market-right">
+            <div class="price" id="sensexPrice">--</div>
+            <div class="change" id="sensexChange">Loading...</div>
+        </div>
+    </div>
+
+    <div class="update-time" id="updated">
+        Connecting to market data...
+    </div>
+
+</section>
+
+<!-- ACCOUNT HANDLING -->
+
+<section class="account-section">
+
+    <div class="account-heading">
+        <span>OUR EXPERTISE</span>
+        <h2>ACCOUNT HANDLING</h2>
+        <p>Professional Support. Transparent Process.</p>
+    </div>
+
+    <div class="account-grid">
+
+        <div class="account-card">
+            <div class="account-icon">◈</div>
+            <h3>Account Assistance</h3>
+            <p>
+                Dedicated support for account-related
+                queries and authorized services.
+            </p>
+        </div>
+
+        <div class="account-card">
+            <div class="account-icon">▤</div>
+            <h3>Portfolio Monitoring</h3>
+            <p>
+                Track portfolio holdings, positions
+                and account information.
+            </p>
+        </div>
+
+        <div class="account-card">
+            <div class="account-icon">◇</div>
+            <h3>Risk Management</h3>
+            <p>
+                Risk awareness, stop-loss discipline
+                and capital protection.
+            </p>
+        </div>
+
+        <div class="account-card">
+            <div class="account-icon">▧</div>
+            <h3>Trade Reporting</h3>
+            <p>
+                Transparent transaction records
+                and periodic account reports.
+            </p>
+        </div>
+
+        <div class="account-card">
+            <div class="account-icon">♧</div>
+            <h3>Client Transparency</h3>
+            <p>
+                Clear service terms, charges
+                and authorized account access.
+            </p>
+        </div>
+
+        <div class="account-card">
+            <div class="account-icon">✧</div>
+            <h3>Dedicated Support</h3>
+            <p>
+                Assistance with account queries
+                and service-related communication.
+            </p>
+        </div>
+
+    </div>
+
+</section>
+
+<!-- TRUST SECTION -->
+
+<section class="trust">
+
+    <h3>OUR SERVICE COMMITMENT</h3>
+
+    <div class="trust-item">
+        <span class="check">✓</span>
+        Clear and transparent service terms
+    </div>
+
+    <div class="trust-item">
+        <span class="check">✓</span>
+        Client-authorized account assistance
+    </div>
+
+    <div class="trust-item">
+        <span class="check">✓</span>
+        Confidential handling of client information
+    </div>
+
+    <div class="trust-item">
+        <span class="check">✓</span>
+        No guaranteed profit or return claims
+    </div>
+
+</section>
+
+<!-- DISCLAIMER -->
+
+<div class="disclaimer">
+    <strong>DISCLAIMER:</strong>
+    Stock market investments are subject to market risks.
+    This website is for informational and educational purposes.
+    Account services are subject to applicable SEBI regulations,
+    required authorization and permitted service scope.
+    No guaranteed returns or profits are promised.
+</div>
+
+</main>
+
+<footer>
+    <strong>GUJRATI TRADER</strong>
+    <p>Professional Account Support & Market Insights</p>
+    <p>© 2026 All Rights Reserved.</p>
+</footer>
+
+<script>
+
+/*
+AUTHORIZED LIVE MARKET API
+
+Backend endpoint: /api/market
+
+Expected JSON:
+
+{
+  "nifty": {"price": 25000, "change": 100},
+  "banknifty": {"price": 55000, "change": -120},
+  "sensex": {"price": 82000, "change": 250}
+}
+
+Connect an authorized market data provider
+through a secure backend. Never expose API keys here.
+*/
+
+async function updateMarket() {
+
+    const updated = document.getElementById("updated");
+
+    try {
+
+        const response = await fetch("/api/market", {
+            cache: "no-store"
+        });
+
+        if (!response.ok) {
+            throw new Error("API unavailable");
+        }
+
+        const data = await response.json();
+
+        const indices = [
+            ["nifty", data.nifty],
+            ["bank", data.banknifty],
+            ["sensex", data.sensex]
+        ];
+
+        indices.forEach(([id, item]) => {
+
+            if (
+                !item ||
+                !Number.isFinite(Number(item.price)) ||
+                !Number.isFinite(Number(item.change))
+            ) {
+                throw new Error("Invalid market data");
+            }
+
+            const price = Number(item.price);
+            const change = Number(item.change);
+
+            document.getElementById(id + "Price")
+                .textContent = price.toLocaleString("en-IN", {
+                    minimumFractionDigits: 2,
+                    maximumFractionDigits: 2
+                });
+
+            const changeElement =
+                document.getElementById(id + "Change");
+
+            changeElement.textContent =
+                (change >= 0 ? "▲ +" : "▼ ") +
+                change.toFixed(2);
+
+            changeElement.className =
+                "change " + (change >= 0 ? "green" : "red");
+
+        });
+
+        updated.textContent =
+            "Last updated: " +
+            new Date().toLocaleTimeString("en-IN");
+
+    } catch (error) {
+
+        updated.textContent =
+            "Market feed unavailable • Data connection required";
+
+        ["nifty", "bank", "sensex"].forEach(id => {
+            document.getElementById(id + "Price").textContent = "--";
+            document.getElementById(id + "Change").textContent =
+                "Unavailable";
+            document.getElementById(id + "Change").className = "change";
+        });
+
+    }
+
+}
+
+updateMarket();
+
+setInterval(updateMarket, 15000);
+
+</script>
+
+</body>
+</html>
